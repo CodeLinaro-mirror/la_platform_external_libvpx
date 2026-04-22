@@ -304,7 +304,7 @@ cd $TEMP_DIR
 echo "Generate config files."
 all_platforms="--enable-external-build --enable-realtime-only --enable-pic"
 all_platforms+=" --disable-install-docs"
-all_platforms+=" --size-limit=4096x3072 --enable-vp9-highbitdepth"
+all_platforms+=" --size-limit=4096x4096 --enable-vp9-highbitdepth"
 gen_config_files x86 "--target=x86-linux-gcc ${all_platforms}"
 gen_config_files x86_64 "--target=x86_64-linux-gcc ${all_platforms}"
 gen_config_files arm-neon \
