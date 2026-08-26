@@ -4,7 +4,6 @@ License: BSD
 License File: libvpx/LICENSE
 
 Cherry-picks:
-68ea923c5 Revert "Remove spinning before calling pthread_mutex_lock"
 
 Description:
 Contains the sources used to compile libvpx.
